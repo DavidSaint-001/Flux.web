@@ -30,6 +30,7 @@ const Hero = () => {
       </Slider>
     </section>
   )
+  
 }
 
 export default Hero;
